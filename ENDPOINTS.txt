@@ -1,0 +1,49 @@
+PROYECTO: ServicioWebAutenticacion
+BASE URL: http://localhost:8080
+
+1. REGISTRO DE USUARIO
+
+Método: POST
+Endpoint: /api/auth/registro
+URL completa: http://localhost:8080/api/auth/registro
+
+Body (JSON):
+{
+  "nombreUsuario": "jose_postman01",
+  "contrasena": "ClavePostman2026"
+}
+
+Respuesta esperada: 201 Created
+Mensaje: Registro satisfactorio.
+
+
+2. INICIO DE SESIÓN
+
+Método: POST
+Endpoint: /api/auth/login
+URL completa: http://localhost:8080/api/auth/login
+
+Body (JSON):
+{
+  "nombreUsuario": "jose_postman01",
+  "contrasena": "ClavePostman2026"
+}
+
+Respuesta esperada: 200 OK
+Mensaje: Autenticación satisfactoria.
+
+
+3. AUTENTICACIÓN FALLIDA
+
+Método: POST
+Endpoint: /api/auth/login
+URL completa: http://localhost:8080/api/auth/login
+
+Body (JSON):
+{
+  "nombreUsuario": "jose_postman01",
+  "contrasena": "Incorrecta123"
+}
+
+Respuesta esperada: 401 Unauthorized
+Mensaje: Error en la autenticación.
